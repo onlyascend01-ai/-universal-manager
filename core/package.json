@@ -1,0 +1,14 @@
+{
+  "name": "universal-manager-core",
+  "version": "0.1.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

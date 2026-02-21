@@ -1,0 +1,30 @@
+{
+  "name": "universal-manager-tui",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "um-tui": "index.js"
+  },
+  "scripts": {
+    "build": "babel index.js --out-file dist/index.js",
+    "start": "npm run build && node dist/index.js",
+    "prestart": "npm install"
+  },
+  "dependencies": {
+    "ink": "^4.1.0",
+    "ink-select-input": "^5.0.0",
+    "ink-text-input": "^5.0.1",
+    "node-fetch": "^3.3.2",
+    "react": "^18.2.0",
+    "universal-manager-core": "file:../core"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "@babel/preset-react": "^7.28.5",
+    "@babel/register": "^7.28.6",
+    "import-jsx": "^5.0.0",
+    "ink-testing-library": "^4.0.0"
+  }
+}

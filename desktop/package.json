@@ -1,0 +1,14 @@
+{
+  "name": "universal-manager-desktop",
+  "version": "0.1.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "universal-manager-core": "file:../core"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0"
+  }
+}
